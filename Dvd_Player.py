@@ -46,10 +46,7 @@ while True:
         if not player:  # only start once per insert
             print("DVD detected! Starting VLC...")
             player = play_dvd()
-            time.sleep(60)
             player.stop()
     else:
         player = None  # reset when disc removed
     time.sleep(2)  # check every 2s
-
-    #Test
